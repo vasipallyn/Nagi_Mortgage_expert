@@ -1,0 +1,17 @@
+2026-04-19 12:05:59,973 - INFO - PyTorch version 2.10.0 available.
+2026-04-19 12:06:03,512 - INFO - No device provided, using cpu
+2026-04-19 12:06:04,237 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-19 12:06:06,087 - INFO - Starting the Bhoomi AI Ingestion Process.
+2026-04-19 12:06:06,101 - INFO - All API Keys loaded successfully and config initialized
+2026-04-19 12:06:06,101 - INFO - No device provided, using cpu
+2026-04-19 12:06:06,261 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-19 12:06:42,323 - INFO - fetching context for the question: 
+what is the price of 5 bedrooms,5 bath house
+2026-04-19 12:06:42,896 - INFO - fetched 0 relevant documents for the question
+2026-04-19 12:06:42,896 - INFO - context fetched:0 documents
+2026-04-19 12:06:44,105 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-04-19 12:07:12,456 - INFO - fetching context for the question: 
+what is the price of 5 bedrooms,5 bath house in frederick,Maryland,USA
+2026-04-19 12:07:12,521 - INFO - fetched 0 relevant documents for the question
+2026-04-19 12:07:12,521 - INFO - context fetched:0 documents
+2026-04-19 12:07:13,556 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"

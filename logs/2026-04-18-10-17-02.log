@@ -1,0 +1,6 @@
+2026-04-18 10:17:02,561 - INFO - Starting the Bhoomi AI Ingestion Process.
+2026-04-18 10:17:04,856 - INFO - Fetching documents from C:\Users\vasip\LLMCourse\Nagi_Mortgage_Expert\data\raw
+2026-04-18 10:17:04,856 - INFO - Processing folder: C:\Users\vasip\LLMCourse\Nagi_Mortgage_Expert\data\raw\kb
+2026-04-18 10:17:04,870 - INFO - Processing folder: C:\Users\vasip\LLMCourse\Nagi_Mortgage_Expert\data\raw\products
+2026-04-18 10:17:04,871 - INFO - Processing folder: C:\Users\vasip\LLMCourse\Nagi_Mortgage_Expert\data\raw\rules
+2026-04-18 10:17:04,881 - INFO - Fetched 13 documents.

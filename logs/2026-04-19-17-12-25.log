@@ -1,0 +1,31 @@
+2026-04-19 17:12:41,292 - INFO - PyTorch version 2.10.0 available.
+2026-04-19 17:12:47,488 - INFO - No device provided, using cpu
+2026-04-19 17:12:48,175 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-19 17:12:51,154 - INFO - Starting the Bhoomi AI Ingestion Process.
+2026-04-19 17:12:51,174 - INFO - All API Keys loaded successfully and config initialized
+2026-04-19 17:12:51,190 - INFO - No device provided, using cpu
+2026-04-19 17:12:51,351 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-19 17:14:15,413 - INFO - No device provided, using cpu
+2026-04-19 17:14:15,964 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-19 17:14:18,510 - INFO - Starting the Bhoomi AI Ingestion Process.
+2026-04-19 17:14:18,515 - INFO - All API Keys loaded successfully and config initialized
+2026-04-19 17:14:18,544 - INFO - No device provided, using cpu
+2026-04-19 17:14:19,108 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-19 17:14:21,734 - INFO - Fetching documents from C:\Users\vasip\LLMCourse\Nagi_Mortgage_Expert\data\raw
+2026-04-19 17:14:21,736 - INFO - Processing folder: C:\Users\vasip\LLMCourse\Nagi_Mortgage_Expert\data\raw\kb
+2026-04-19 17:14:21,744 - INFO - Processing folder: C:\Users\vasip\LLMCourse\Nagi_Mortgage_Expert\data\raw\products
+2026-04-19 17:14:21,744 - INFO - Processing folder: C:\Users\vasip\LLMCourse\Nagi_Mortgage_Expert\data\raw\rules
+2026-04-19 17:14:21,757 - INFO - Fetched 13 documents.
+2026-04-19 17:14:21,757 - INFO - Completed fetching documents.
+2026-04-19 17:14:21,757 - INFO - Creating chunks from documents
+2026-04-19 17:14:21,760 - INFO - Created 58 chunks.
+2026-04-19 17:14:21,760 - INFO - Completed creating chunks. 58 chunks created.
+2026-04-19 17:14:21,760 - INFO - Creating embeddings for chunks
+2026-04-19 17:14:24,022 - INFO - Embeddings created successfully.
+2026-04-19 17:14:24,052 - INFO - There are 58 vectors with 384 dimensions in the vector store
+2026-04-19 17:14:24,052 - INFO - completed creating embeddings for chunks.
+2026-04-19 17:14:42,104 - INFO - fetching context for the question: 
+what is PFA?
+2026-04-19 17:14:42,261 - INFO - fetched 0 relevant documents for the question
+2026-04-19 17:14:42,261 - INFO - context fetched:0 documents
+2026-04-19 17:14:43,294 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"

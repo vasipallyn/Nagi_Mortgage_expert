@@ -1,0 +1,4 @@
+2026-04-19 11:45:10,273 - INFO - PyTorch version 2.10.0 available.
+2026-04-19 11:45:14,777 - INFO - No device provided, using cpu
+2026-04-19 11:45:15,273 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-04-19 11:45:17,971 - INFO - Starting the Bhoomi AI Ingestion Process.
